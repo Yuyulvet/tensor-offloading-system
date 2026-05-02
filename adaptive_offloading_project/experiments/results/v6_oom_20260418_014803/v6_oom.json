@@ -1,0 +1,82 @@
+{
+  "32": {
+    "baseline": {
+      "status": "success",
+      "peak_mb": 3841.0322265625
+    },
+    "v6": {
+      "status": "success",
+      "peak_mb": 1806.443359375
+    }
+  },
+  "48": {
+    "baseline": {
+      "status": "success",
+      "peak_mb": 5204.9072265625
+    },
+    "v6": {
+      "status": "success",
+      "peak_mb": 1792.208984375
+    }
+  },
+  "64": {
+    "baseline": {
+      "status": "success",
+      "peak_mb": 6571.0322265625
+    },
+    "v6": {
+      "status": "success",
+      "peak_mb": 1790.630859375
+    }
+  },
+  "96": {
+    "baseline": {
+      "status": "success",
+      "peak_mb": 9291.37646484375
+    },
+    "v6": {
+      "status": "success",
+      "peak_mb": 1864.4677734375
+    }
+  },
+  "128": {
+    "baseline": {
+      "status": "success",
+      "peak_mb": 12029.48583984375
+    },
+    "v6": {
+      "status": "success",
+      "peak_mb": 2024.2021484375
+    }
+  },
+  "192": {
+    "baseline": {
+      "status": "OOM",
+      "peak_mb": 16774.4814453125
+    },
+    "v6": {
+      "status": "?",
+      "peak_mb": 0
+    }
+  },
+  "256": {
+    "baseline": {
+      "status": "skipped",
+      "peak_mb": 0
+    },
+    "v6": {
+      "status": "?",
+      "peak_mb": 0
+    }
+  },
+  "320": {
+    "baseline": {
+      "status": "skipped",
+      "peak_mb": 0
+    },
+    "v6": {
+      "status": "?",
+      "peak_mb": 0
+    }
+  }
+}
